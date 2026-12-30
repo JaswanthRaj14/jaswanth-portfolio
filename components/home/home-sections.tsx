@@ -7,7 +7,7 @@ import { Container, SectionHeading } from '@/components/section'
 import { LinkButton } from '@/components/link-button'
 import { Reveal, RevealGroup, RevealItem } from '@/components/motion/reveal'
 import { ProjectCard } from '@/components/projects/project-card'
-import { BuildingCard } from '@/components/building-card'
+
 
 function HomeSection({ id, children, muted }: { id: string; children: React.ReactNode; muted?: boolean }) {
   return (
@@ -63,31 +63,6 @@ export function FeaturedProjects() {
         {featuredProjects.slice(0, 4).map((project) => (
           <RevealItem as="li" key={project.slug}>
             <ProjectCard project={project} />
-          </RevealItem>
-        ))}
-      </RevealGroup>
-    </HomeSection>
-  )
-}
-
-export function BuildingPreview() {
-  return (
-    <HomeSection id="building-preview">
-      <SectionHeading
-        id="building-preview"
-        eyebrow="Currently Building"
-        title="What I'm working on now"
-        action={
-          <LinkButton href="/currently-building" variant="outline">
-            See Progress
-            <ArrowRight aria-hidden="true" />
-          </LinkButton>
-        }
-      />
-      <RevealGroup as="ul" className="mt-10 grid gap-5 md:grid-cols-2">
-        {currentlyBuilding.map((project) => (
-          <RevealItem as="li" key={project.title}>
-            <BuildingCard project={project} compact />
           </RevealItem>
         ))}
       </RevealGroup>
