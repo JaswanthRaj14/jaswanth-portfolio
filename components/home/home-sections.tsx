@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { ArrowRight, Award, GraduationCap, Mail, Trophy } from 'lucide-react'
-import { about, currentlyBuilding, siteConfig, skillGroups } from '@/lib/data/site'
+import { about, siteConfig, skillGroups } from '@/lib/data/site'
 import { featuredProjects } from '@/lib/data/projects'
 import { certifications } from '@/lib/data/certifications'
 import { Container, SectionHeading } from '@/components/section'
