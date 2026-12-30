@@ -20,7 +20,7 @@ export default function LearningJourneyPage() {
       <Container className="max-w-3xl pb-16">
         <LearningTimeline />
       </Container>
-      <RelatedPages hrefs={['/currently-building', '/skills', '/certifications']} />
+      <RelatedPages hrefs={['/skills', '/certifications']} />
     </>
   )
 }
