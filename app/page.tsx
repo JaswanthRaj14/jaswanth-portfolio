@@ -1,7 +1,6 @@
 import { Hero } from '@/components/home/hero'
 import {
   AboutPreview,
-  BuildingPreview,
   ContactCta,
   CredentialsPreview,
   FeaturedProjects,
@@ -14,7 +13,6 @@ export default function HomePage() {
       <Hero />
       <AboutPreview />
       <FeaturedProjects />
-      <BuildingPreview />
       <SkillsPreview />
       <CredentialsPreview />
       <ContactCta />
